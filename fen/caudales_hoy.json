@@ -1,6 +1,6 @@
 {
-    "fecha":  "2026-12-23",
-    "generado":  "2026-12-23T07:01-05:00",
+    "fecha":  "2026-12-24",
+    "generado":  "2026-12-24T07:01-05:00",
     "fuente":  "SENAMHI (monitoreo hidrológico, plataforma Phisis) · datos en tiempo casi real, sin control de calidad",
     "estaciones":  [
                        {
@@ -41,10 +41,10 @@
                            "rio":  "Rímac (San Mateo)",
                            "est":  "San Mateo",
                            "cod":  "212605",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  9.292,
-                           "anomalia_pct":  -30.2,
+                           "caudal_m3s":  11.14,
+                           "anomalia_pct":  -20.6,
                            "condicion":  "Ligeramente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -52,7 +52,7 @@
                                             "naranja":  34,
                                             "rojo":  41
                                         },
-                           "pct_umbral_amarillo":  37.2,
+                           "pct_umbral_amarillo":  44.6,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -60,8 +60,8 @@
                            "rio":  "Lurín",
                            "est":  "Antapucro",
                            "cod":  "212700",
-                           "hora":  "2026-12-23T01:00-05:00",
-                           "nivel_m":  1.12,
+                           "hora":  "2026-12-24T01:00-05:00",
+                           "nivel_m":  1.29,
                            "caudal_m3s":  null,
                            "anomalia_pct":  null,
                            "condicion":  "",
@@ -98,8 +98,8 @@
                            "rio":  "Cañete",
                            "est":  "Socsi",
                            "cod":  "472191AC",
-                           "hora":  "2026-12-23T01:00-05:00",
-                           "nivel_m":  0.62,
+                           "hora":  "2026-12-24T01:00-05:00",
+                           "nivel_m":  0.65,
                            "caudal_m3s":  null,
                            "anomalia_pct":  null,
                            "condicion":  "",
@@ -117,18 +117,18 @@
                            "rio":  "Rímac",
                            "est":  "Chosica",
                            "cod":  "47278214",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  30.304,
-                           "anomalia_pct":  -2.4,
-                           "condicion":  "Normal",
+                           "caudal_m3s":  33.895,
+                           "anomalia_pct":  19.1,
+                           "condicion":  "Ligeramente sobre lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
                                             "amarillo":  75,
                                             "naranja":  90,
                                             "rojo":  120
                                         },
-                           "pct_umbral_amarillo":  40.4,
+                           "pct_umbral_amarillo":  45.2,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -136,10 +136,10 @@
                            "rio":  "Chillón (Obrajillo)",
                            "est":  "Obrajillo",
                            "cod":  "47E9F488",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  1.733,
-                           "anomalia_pct":  -71.7,
+                           "caudal_m3s":  1.895,
+                           "anomalia_pct":  -70.1,
                            "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -147,7 +147,7 @@
                                             "naranja":  20.72,
                                             "rojo":  27.45
                                         },
-                           "pct_umbral_amarillo":  11.6,
+                           "pct_umbral_amarillo":  12.6,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -155,10 +155,10 @@
                            "rio":  "San Juan (Chincha)",
                            "est":  "Conta",
                            "cod":  "203501",
-                           "hora":  "2026-12-22T09:00-05:00",
+                           "hora":  "2026-12-23T09:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  7.401,
-                           "anomalia_pct":  119.7,
+                           "caudal_m3s":  21.402,
+                           "anomalia_pct":  493.9,
                            "condicion":  "Significativamente sobre lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -166,7 +166,7 @@
                                             "naranja":  140,
                                             "rojo":  250
                                         },
-                           "pct_umbral_amarillo":  10.6,
+                           "pct_umbral_amarillo":  30.6,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -174,18 +174,18 @@
                            "rio":  "Pisco",
                            "est":  "Letrayoc",
                            "cod":  "213403",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  18.52,
-                           "anomalia_pct":  -49.2,
-                           "condicion":  "Ligeramente por debajo de lo normal",
+                           "caudal_m3s":  10.552,
+                           "anomalia_pct":  -72.9,
+                           "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
                                             "amarillo":  90,
                                             "naranja":  140,
                                             "rojo":  250
                                         },
-                           "pct_umbral_amarillo":  20.6,
+                           "pct_umbral_amarillo":  11.7,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -223,10 +223,10 @@
                            "rio":  "Ica (El Tambo Huamaní)",
                            "est":  "El Tambo Huamani",
                            "cod":  "213504",
-                           "hora":  "2026-12-22T05:00-05:00",
+                           "hora":  "2026-12-23T09:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  13.048,
-                           "anomalia_pct":  -44.1,
+                           "caudal_m3s":  16.734,
+                           "anomalia_pct":  -24,
                            "condicion":  "Ligeramente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -234,7 +234,7 @@
                                             "naranja":  150,
                                             "rojo":  280
                                         },
-                           "pct_umbral_amarillo":  14.5,
+                           "pct_umbral_amarillo":  18.6,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -242,10 +242,10 @@
                            "rio":  "Grande (Llauta)",
                            "est":  "Llauta",
                            "cod":  "213600",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-23T13:00-05:00",
                            "nivel_m":  null,
                            "caudal_m3s":  0.108,
-                           "anomalia_pct":  -83.6,
+                           "anomalia_pct":  -83.9,
                            "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -261,10 +261,10 @@
                            "rio":  "Grande / Nasca (Huallpoca)",
                            "est":  "Huallpoca",
                            "cod":  "230712",
-                           "hora":  "2026-12-22T09:00-05:00",
+                           "hora":  "2026-12-23T09:00-05:00",
                            "nivel_m":  null,
                            "caudal_m3s":  0.534,
-                           "anomalia_pct":  -96.5,
+                           "anomalia_pct":  -96.2,
                            "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -280,8 +280,8 @@
                            "rio":  "Ucayali",
                            "est":  "Lpo Pucallpa",
                            "cod":  "240504",
-                           "hora":  "2026-12-21T02:00-05:00",
-                           "nivel_m":  146.287,
+                           "hora":  "2026-12-23T02:00-05:00",
+                           "nivel_m":  146.666,
                            "caudal_m3s":  null,
                            "anomalia_pct":  null,
                            "condicion":  "",
@@ -291,7 +291,7 @@
                                             "naranja":  147.548,
                                             "rojo":  147.848
                                         },
-                           "pct_umbral_amarillo":  99.3,
+                           "pct_umbral_amarillo":  99.6,
                            "unidad":  "m.s.n.m",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -299,10 +299,10 @@
                            "rio":  "Ucayali (Lagarto · Atalaya)",
                            "est":  "Lagarto Ird",
                            "cod":  "251105",
-                           "hora":  "2026-12-20T04:00-05:00",
-                           "nivel_m":  203.03,
+                           "hora":  "2026-12-23T03:00-05:00",
+                           "nivel_m":  202.14,
                            "caudal_m3s":  null,
-                           "anomalia_pct":  -0.4,
+                           "anomalia_pct":  -0.8,
                            "condicion":  "Normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -310,7 +310,7 @@
                                             "naranja":  205.5,
                                             "rojo":  206.5
                                         },
-                           "pct_umbral_amarillo":  99,
+                           "pct_umbral_amarillo":  98.6,
                            "unidad":  "m.s.n.m",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -318,10 +318,10 @@
                            "rio":  "Paucartambo",
                            "est":  "Paucartambo",
                            "cod":  "250405",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  72.119,
-                           "anomalia_pct":  58.3,
+                           "caudal_m3s":  77.725,
+                           "anomalia_pct":  66,
                            "condicion":  "Significativamente sobre lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -329,7 +329,7 @@
                                             "naranja":  110,
                                             "rojo":  160
                                         },
-                           "pct_umbral_amarillo":  90.1,
+                           "pct_umbral_amarillo":  97.2,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -352,10 +352,10 @@
                            "rio":  "Urubamba (Km 105 Machupicchu)",
                            "est":  "Intihuatana Km105",
                            "cod":  "472935F2",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  69.666,
-                           "anomalia_pct":  -51.2,
+                           "caudal_m3s":  54.61,
+                           "anomalia_pct":  -60,
                            "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -363,7 +363,7 @@
                                             "naranja":  517.33,
                                             "rojo":  802.75
                                         },
-                           "pct_umbral_amarillo":  17.6,
+                           "pct_umbral_amarillo":  13.8,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -371,18 +371,18 @@
                            "rio":  "Urubamba / Vilcanota",
                            "est":  "Pisac",
                            "cod":  "472A6280",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  40.031,
-                           "anomalia_pct":  -47,
-                           "condicion":  "Ligeramente por debajo de lo normal",
+                           "caudal_m3s":  39.01,
+                           "anomalia_pct":  -50.9,
+                           "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
                                             "amarillo":  260,
                                             "naranja":  320,
                                             "rojo":  400
                                         },
-                           "pct_umbral_amarillo":  15.4,
+                           "pct_umbral_amarillo":  15,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        },
@@ -390,7 +390,7 @@
                            "rio":  "Urubamba (Chilca · Ollantaytambo)",
                            "est":  "Chilca",
                            "cod":  "472A9204",
-                           "hora":  "2026-12-23T01:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  2.85,
                            "caudal_m3s":  null,
                            "anomalia_pct":  null,
@@ -409,10 +409,10 @@
                            "rio":  "Apurímac",
                            "est":  "Puente Cunyac",
                            "cod":  "472C44A2",
-                           "hora":  "2026-12-22T13:00-05:00",
+                           "hora":  "2026-12-24T01:00-05:00",
                            "nivel_m":  null,
-                           "caudal_m3s":  61.544,
-                           "anomalia_pct":  -72.1,
+                           "caudal_m3s":  62.36,
+                           "anomalia_pct":  -77,
                            "condicion":  "Significativamente por debajo de lo normal",
                            "alerta":  "verde",
                            "umbrales":  {
@@ -420,7 +420,7 @@
                                             "naranja":  1557.6,
                                             "rojo":  2064.7
                                         },
-                           "pct_umbral_amarillo":  7,
+                           "pct_umbral_amarillo":  7.1,
                            "unidad":  "m3/s",
                            "url":  "https://www.senamhi.gob.pe/?p=monitoreo-hidrologico"
                        }
